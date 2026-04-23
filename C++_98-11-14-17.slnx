@@ -1,0 +1,38 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Chapter Four/">
+    <Project Path="4-X/4-1 模板概念 函数模板定义 调用/4-1 模板概念 函数模板定义 调用.vcxproj" />
+  </Folder>
+  <Folder Name="/Chapter Three/">
+    <Project Path="3-X/3-01 成员函数、对象拷贝、私有成员/3-01 成员函数、对象拷贝、私有成员.vcxproj" />
+    <Project Path="3-X/3-02 构造函数详解 explicit 初始化列表/3-02 构造函数详解 explicit 初始化列表.vcxproj" />
+    <Project Path="3-X/3-03 inline const mutable this stat/3-03 inline const mutable this stat.vcxproj" />
+    <Project Path="3-X/3-04 类内初始化 默认构造函数 =default/3-04 类内初始化 默认构造函数 =default.vcxproj" />
+    <Project Path="3-X/3-05 拷贝构造函数/3-05 拷贝构造函数.vcxproj" />
+    <Project Path="3-X/3-06 重载运算符 拷贝赋值运算符 析构函数/3-06 重载运算符 拷贝赋值运算符 析构函数.vcxproj" />
+    <Project Path="3-X/3-07 派生类 调用顺序 访问等级 函数遮蔽/3-07 派生类 调用顺序 访问等级 函数遮蔽.vcxproj" />
+    <Project Path="3-X/3-08 基类指针 虚纯虚函数 多态性 虚析构/3-08 基类指针 虚纯虚函数 多态性 虚析构.vcxproj" />
+    <Project Path="3-X/3-09 友元函数 友元类 友元成员函数/3-09 友元函数 友元类 友元成员函数.vcxproj" />
+    <Project Path="3-X/3-10 RTTI, dynamic_cast, typeid, 虚函数表/3-10 RTTI, dynamic_cast, typeid, 虚函数表.vcxproj" />
+    <Project Path="3-X/3-11 基类与派生类关系的详细再探讨/3-11 基类与派生类关系的详细再探讨.vcxproj" />
+    <Project Path="3-X/3-12 左值 右值 左值引用 右值引用 move/3-12 左值 右值 左值引用 右值引用 move.vcxproj" />
+    <Project Path="3-X/3-13 临时对象深入探讨 解析 提高性能手段/3-13 临时对象深入探讨 解析 提高性能手段.vcxproj" />
+    <Project Path="3-X/3-14 对象移动 移动构造函数 移动赋值运算符/3-14 对象移动 移动构造函数 移动赋值运算符.vcxproj" />
+    <Project Path="3-X/3-15 继承的构造函数 多重继承 虚继承/3-15 继承的构造函数 多重继承 虚继承.vcxproj" />
+    <Project Path="3-X/3-16 类型转换构造函数 运算符 类成员指针/3-16 类型转换构造函数 运算符 类成员指针.vcxproj" />
+  </Folder>
+  <Folder Name="/Chapter Two/">
+    <Project Path="2-X/2-02 命名空间简介-基本输入输出/2-02 命名空间简介-基本输入输出.vcxproj" />
+    <Project Path="2-X/2-03 auto 头文件防卫 引用 常量/2-03 auto 头文件防卫 引用 常量.vcxproj" />
+    <Project Path="2-X/2-04 范围for new内存动态分配 nullptr/2-04 范围for new内存动态分配 nullptr.vcxproj" />
+    <Project Path="2-X/2-05 结构 权限修饰符 类简介/2-05 结构 权限修饰符 类简介.vcxproj" />
+    <Project Path="2-X/2-06 函数新特性 内联函数 const详解/2-06 函数新特性 内联函数 const详解.vcxproj" />
+    <Project Path="2-X/2-07 string类型介绍/2-07 string类型介绍.vcxproj" />
+    <Project Path="2-X/2-08 vector类型/2-08 vector类型.vcxproj" />
+    <Project Path="2-X/2-09 迭代器精彩演绎 失效分析及弥补 实战/2-09 迭代器精彩演绎 失效分析及弥补 实战.vcxproj" />
+    <Project Path="2-X/2-10 类型转换 static_cast, reinterpret_cast 等/2-10 类型转换 static_cast, reinterpret_cast 等.vcxproj" />
+  </Folder>
+</Solution>
